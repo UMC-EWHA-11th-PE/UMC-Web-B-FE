@@ -1,3 +1,4 @@
+
 # Dependencies
 node_modules/
 .pnpm-store/
@@ -24,3 +25,5 @@ dist/
 coverage/
 *.log
 .DS_Store
+node_modules
+dist
